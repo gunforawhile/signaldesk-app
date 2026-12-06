@@ -80,10 +80,6 @@ The dashboard receives issue updates live. Run the generator more than once to s
 
 This is a local portfolio MVP. It uses one shared development key, has no user accounts or per-team authorization, and has no rate limiting yet. Error grouping currently lowercases messages and replaces digit runs before fingerprinting; real monitoring products need richer stack-trace parsing and configurable grouping. The event stream polls PostgreSQL every two seconds and emits changed issue snapshots. It is suitable for a local demo, not a production on-call service.
 
-## Portfolio presentation
-
-Show the issue list, live 24-hour chart, an issue’s event history and notes, and a deployment marker followed by an event. Explain the retry-safe event ID, PostgreSQL uniqueness constraint/advisory lock, SSE stream, and the limits listed above. Only add performance numbers to a resume after measuring them yourself.
-
 ## Project keys
 
 The app creates a default `Demo workspace` and assigns existing local data to it at startup. Its existing `SIGNALDESK_INGESTION_KEY` is seeded as a project key, stored only as a SHA-256 hash, and continues to power the local dashboard. Create a separate `SIGNALDESK_ADMIN_KEY` in `api/.env` to manage projects and keys. Admin routes can create projects, create additional project keys, list key prefixes/last-used metadata, and revoke keys. A new raw project key is returned only when created; the database stores its hash.
