@@ -102,5 +102,3 @@ python examples\run_sample_service.py
 ```
 
 The example sends a deployment marker, followed by a structured error event. It uses only Python's standard library. The secret stays in the ignored local `.env` file.
-
-For a compact interview walkthrough and a resume bullet, see [docs/portfolio-walkthrough.md](docs/portfolio-walkthrough.md).
