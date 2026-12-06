@@ -17,9 +17,7 @@ SignalDesk is an incident-triage MVP for small software teams. It accepts applic
 
 See [docs/architecture.md](docs/architecture.md) for the request flow, data model, design decisions, and current limitations.
 
-## Free local setup
-
-The development setup uses free software and runs on your computer: Python, Node.js/npm, Git, PostgreSQL, FastAPI, Next.js, and their open-source packages. No paid API, AI key, cloud hosting, or custom domain is needed.
+## Local setup
 
 ### 1. Configure the API
 
