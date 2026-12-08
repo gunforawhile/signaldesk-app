@@ -1,5 +1,4 @@
 # SignalDesk
-
 SignalDesk is an incident-triage MVP for small software teams. It accepts application errors, groups repeats into issues, shows live event volume, and gives engineers an investigation timeline with notes and deployment context.
 
 ## What it does
