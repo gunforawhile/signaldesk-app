@@ -12,6 +12,8 @@ SignalDesk is an incident-triage MVP for small software teams. It accepts applic
 - Records deployment markers and shows nearby releases; a cautious hint appears when an issue event follows a release within an hour.
 - Includes a Python demo event generator that uses only the standard library.
 
+<img width="9152" height="7677" alt="diagram" src="https://github.com/user-attachments/assets/526cc45c-bdc2-421e-bc0d-5ffd7439927e" />
+
 ## Architecture
 
 See [docs/architecture.md](docs/architecture.md) for the request flow, data model, design decisions, and current limitations.
